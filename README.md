@@ -1,3 +1,11 @@
+> **🗄 Репозиторий в архиве с 04.12.2026.** Движок памяти Kortex (граф + вектор) не развивается с 19.10.2026; Кортекс живёт в отдельном репозитории.
+>
+> **Куда смотреть теперь:**
+> - [poh-cortex](https://github.com/po-helper-org/poh-cortex) — Кортекс
+> - [harness-memory-base](https://github.com/po-helper-org/harness-memory-base) — база памяти харнесса
+>
+> Реестр архивных репозиториев и причин — server-infra `docs/REPOSITORIES.md`, раздел «Архив».
+
 # poh-memory-engine
 
 Движок памяти **Kortex** — построение и обслуживание графа знаний по правилам и принципам методологии **PAF** (Product Adaptive Framework, productframework.ru, CC BY-SA 4.0).
